@@ -1,2 +1,2 @@
-clock build=24 version=24.0 size=9157724 sha256=7d1af3ff58aef2200532f7900cbd0b863a8c373d40b7626f0bf0698507a227f0 url=https://raw.githubusercontent.com/azmansuri93/phone-apps/main/auto-announcer-v24-3cf3a2e9.apk
-engine build=15 version=2.13 size=9133142 sha256=9ef9f1d959ddc3361ab105f115e1edb262b61bf1dec91cbc062cf850266b649e url=https://raw.githubusercontent.com/azmansuri93/phone-apps/main/hindi-vaani-v15-f973e789.apk
+clock build=25 version=25.0 size=9161820 sha256=905166c5a1d95e1fe41f35a2ea627fa040af8eb7e2b160877ef3ab9c77ce7a85 url=https://raw.githubusercontent.com/azmansuri93/phone-apps/main/auto-announcer-v25.apk
+engine build=16 version=2.14 size=9137238 sha256=a04973e3f93c84300f936465408f343e28e4ab149e8773aeb1eb337fe42c2a56 url=https://raw.githubusercontent.com/azmansuri93/phone-apps/main/hindi-vaani-v16.apk
